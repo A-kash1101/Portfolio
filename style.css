@@ -11,6 +11,7 @@ body {
     
 }
 
+
 .borderBox{
     position: relative;
     left:0%;
@@ -28,8 +29,7 @@ body {
     margin: 0%;
     padding: 0%;
     background-image: linear-gradient(30deg, #18062f, rgb(4, 0, 8));
-    -webkit-text-stroke: 3px rgb(255, 254, 254);
-    color: transparent;
+    -webkit-text-stroke: 3px rgb(255, 254, 254);    
 }
 
 .firstName {
@@ -73,15 +73,16 @@ body {
   /* The Modern Tech Background Art */
   background-color: #0c0f1d33;
   background-image: 
-    linear-gradient(rgba(0, 255, 249, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 255, 249, 0.05) 1px, transparent 1px);
-  background-size: 20px 20px;
+    linear-gradient(rgba(64, 75, 149, 0.375) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(187, 224, 255, 0.189) 1px, transparent 1px);
+  background-size: 20px 20px;   
   background-position: center;
   
   /* Subtle outer tech glow */
   box-shadow: 0 0 20px rgba(0, 255, 251, 0.014), inset 0 0 15px rgba(0, 255, 249, 0.1);
 }
 .here {
+
     padding: 4%;
     margin: 0px;
     font-size: 8vw;
@@ -89,7 +90,13 @@ body {
     display: inline-block;
     flex-direction: column; /* Stack the span elements vertically */
     /* line-height: 1; Remove extra space between letters */
+    -webkit-text-fill-color: rgba(206, 223, 255, 0.908);
+    
     }
+
+.here p{
+    background-color: #ff111158;
+}
 
 .here span {
 
@@ -97,7 +104,7 @@ body {
     background: linear-gradient(0deg, rgb(25, 46, 41), rgb(67, 149, 153));
     -webkit-background-clip: text;  /* Webkit prefix for Safari/Chrome */
     background-clip: text; /* Standard syntax */
-    color: transparent; /* Make the text transparent to show the gradient */
+    color: lightcoral; /* Make the text transparent to show the gradient */
     display: block; /* Make each letter block-level */
     margin: 0; /* Remove extra space */
     padding: 0;
@@ -127,8 +134,9 @@ nav {
 nav:hover{
     background: rgba(53, 40, 80, 0);
   box-shadow: 0 0 5px #88888887;
+  color: aliceblue;
   animation: cubic-bezier(0.39, 0.575, 0.565, 1) 3s linear infinite;
-  opacity: 0.7;
+  opacity: 1;
 }
 
 nav ul {
@@ -142,6 +150,9 @@ nav ul {
  nav li{
     font-weight: 600;
     margin-inline: 50px; 
+ }
+ nav li:hover{
+    text-decoration-style: wavy ;
  }
 
 
